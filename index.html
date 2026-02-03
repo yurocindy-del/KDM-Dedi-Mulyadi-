@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bantuan Finansial Dedi Mulyadi - Informasi Resmi</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .navbar-brand{font-weight:bold;font-size:1.5rem}
+        .hero-section{
+            background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+            url('https://source.unsplash.com/random/1200x400?finance,help') center/cover no-repeat;
+            color:#fff;padding:80px 0;margin-bottom:40px
+        }
+        .news-card{margin-bottom:30px;transition:.3s}
+        .news-card:hover{transform:translateY(-5px)}
+        .news-card img{height:200px;object-fit:cover}
+        .trending-badge{background:#dc3545;color:#fff;padding:5px 10px;border-radius:5px;font-size:.8rem}
+        footer{background:#f8f9fa;padding:30px 0;margin-top:50px}
+        .live-dot{
+    animation: blink 1s infinite;
+}
+@keyframes blink{
+    0%,100%{opacity:1}
+    50%{opacity:.4}
+}
+.penerima-item{
+    background:#263840;
+    border-radius:12px;
+    padding:12px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:10px;
+}
+.penerima-left{
+    display:flex;
+    align-items:center;
+}
+.penerima-left img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    margin-right:12px;
+}
+.status-diterima{
+    color:#00ffcc;
+    font-weight:bold;
+    font-size:.9rem;
+}
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand text-danger" href="#">Trans<span class="text-dark">TV</span></a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-section">
+    <div class="container">
+        <span class="trending-badge">INFO RESMI</span>
+        <h1 class="display-5 fw-bold mt-3">
+            Bantuan Finansial Dedi Mulyadi Resmi Dibuka  
+        </h1>
+        <p class="lead">
+            Panduan lengkap syarat, cara pendaftaran, dan mekanisme pencairan bantuan untuk masyarakat.
+        </p>
+        <a href="#cara" class="btn btn-danger btn-lg">Lihat Cara Pengambilan</a>
+    </div>
+</section>
+
+<div class="container">
+
+<!-- BERITA UTAMA -->
+<section class="mb-5">
+    <h2 class="fw-bold mb-4">Informasi Bantuan Finansial Dedi Mulyadi</h2>
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card news-card shadow">
+                <img src="https://i.supaimg.com/19869bbe-08b1-4492-8f75-e51d9cbe6709.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="fw-bold">
+                        Apa Itu Bantuan Finansial Dedi Mulyadi?
+                    </h5>
+                    <p class="text-muted small">Diperbarui hari ini</p>
+                    <p>
+                        Bantuan finansial ini merupakan program kepedulian sosial yang ditujukan
+                        untuk membantu masyarakat kurang mampu, korban musibah, serta pelaku UMKM.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card news-card shadow">
+                <img src="https://i.supaimg.com/572b7e99-fe82-4391-a1d7-7682e71b35b8.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="fw-bold">
+                        Syarat Penerima Bantuan
+                    </h5>
+                    <ul>
+                        <li>Warga Negara Indonesia</li>
+                        <li>Memiliki KTP aktif</li>
+                        <li>Termasuk masyarakat membutuhkan</li>
+                        <li>Tidak sedang menerima bantuan serupa</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card news-card shadow">
+                <img src="https://i.supaimg.com/0dadda9c-3be6-418f-8e09-9315b48d599e.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="fw-bold">
+                        Besaran Bantuan yang Diberikan
+                    </h5>
+                    <p>
+                        Nominal bantuan disesuaikan dengan kondisi penerima,
+                        berkisar dari <strong>Rp500.000 hingga Rp200.000.000</strong>
+                        berdasarkan hasil verifikasi.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- LIVE UPDATE BANTUAN -->
+<section class="mb-5">
+    <div class="card shadow-lg border-0" style="background:#1f2d34;color:#fff;border-radius:16px">
+        <div class="card-body p-4">
+
+            <div class="d-flex align-items-center mb-3">
+                <span class="badge bg-danger me-2 live-dot">LIVE UPDATE</span>
+                <h5 class="mb-0 fw-bold">DEDI MULYADI</h5>
+            </div>
+            <p class="text-light mb-4">Bantuan Finansial</p>
+
+            <div class="mb-3">
+                <div class="d-flex justify-content-between">
+                    <small>Sisa Kuota</small>
+                    <small><span id="sisaKuota">320</span> / 2.500 •Pemenang</small>
+                </div>
+                <div class="progress mt-2" style="height:10px">
+                    <div id="progressKuota" class="progress-bar progress-bar-striped progress-bar-animated"
+                         style="width:64%;background:linear-gradient(90deg,#00ffcc,#f1c40f)">
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-secondary">
+
+            <h6 class="mb-3">🎉 Penerima Terbaru</h6>
+
+            <div id="penerimaList"></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FORM PENDAFTARAN -->
+<section id="cara">
+    <h2 class="fw-bold mb-4">Formulir Pendaftaran Bantuan</h2>
+
+    <div class="card shadow mb-4">
+        <div class="card-body">
+            <form id="formBantuan" onsubmit="kirimWhatsApp(); return false;">
+                
+                <div class="mb-3">
+                    <label class="form-label">Nama Lengkap</label>
+                    <input type="text" class="form-control" id="nama" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">NIK</label>
+                    <input type="text" class="form-control" id="nik" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Alamat Lengkap</label>
+                    <textarea class="form-control" id="alamat" rows="3" required></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Nomor HP Aktif</label>
+                    <input type="text" class="form-control" id="hp" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Alasan Permohonan Bantuan</label>
+                    <textarea class="form-control" id="alasan" rows="3" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-success btn-lg">
+                    <i class="fab fa-whatsapp"></i> Kirim Permohonan via WhatsApp
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <div class="alert alert-warning">
+        ⚠️ <strong>Peringatan:</strong><br>
+        Proses pendaftaran <strong>tidak dipungut biaya</strong>.  
+        Tombol hanya akan mengarahkan ke WhatsApp resmi.
+    </div>
+</section>
+
+<!-- Footer -->  
+<footer>  
+    <div class="container">  
+        <div class="row">  
+            <div class="col-lg-4 mb-4">  
+                <h5 class="fw-bold mb-3">TransTV</h5>  
+                <p>Sumber informasi berita viral terbaru dan terpercaya di Indonesia dan Asia.</p>  
+                <div class="mt-3">  
+                    <a href="#" class="text-dark me-3"><i class="fab fa-facebook-f"></i></a>  
+                    <a href="#" class="text-dark me-3"><i class="fab fa-twitter"></i></a>  
+                    <a href="#" class="text-dark me-3"><i class="fab fa-instagram"></i></a>  
+                    <a href="#" class="text-dark"><i class="fab fa-youtube"></i></a>  
+                </div>  
+            </div>  
+            <div class="col-lg-4 mb-4">  
+                <h5 class="fw-bold mb-3">Kategori Berita</h5>  
+                <ul class="list-unstyled">  
+                    <li><a href="#" class="text-dark text-decoration-none">Politik</a></li>  
+                    <li><a href="#" class="text-dark text-decoration-none">Hiburan</a></li>  
+                    <li><a href="#" class="text-dark text-decoration-none">Olahraga</a></li>  
+                    <li><a href="#" class="text-dark text-decoration-none">Teknologi</a></li>  
+                    <li><a href="#" class="text-dark text-decoration-none">Kesehatan</a></li>  
+                    <li><a href="#" class="text-dark text-decoration-none">Kuliner</a></li>  
+                </ul>  
+            </div>  
+            <div class="col-lg-4 mb-4">  
+                <h5 class="fw-bold mb-3">Hubungi Kami</h5>  
+                <ul class="list-unstyled">  
+                    <li class="mb-2"><i class="fas fa-map-marker-alt text-danger me-2"></i> Jl. Gatot Subroto Tower1 lantai 12</li>  
+                    <li class="mb-2"><i class="fas fa-envelope text-danger me-2"></i> info@transtv.id</li>  
+                    <li><i class="fas fa-phone text-danger me-2"></i> (62)8 136032 961</li>  
+                </ul>  
+            </div>  
+        </div>  
+        <hr>  
+        <div class="text-center">  
+            <p class="mb-0">&copy; 2026 TransTV. Hak Cipta Dilindungi.</p>  
+        </div>  
+    </div>  
+</footer>  
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Script Custom -->
+<script>
+function kirimWhatsApp() {
+    var nama = document.getElementById("nama").value;
+    var nik = document.getElementById("nik").value;
+    var alamat = document.getElementById("alamat").value;
+    var hp = document.getElementById("hp").value;
+    var alasan = document.getElementById("alasan").value;
+
+    var pesan =
+        "Pendaftaran Bantuan Finansial\n\n" +
+        "Nama: " + nama + "\n" +
+        "NIK: " + nik + "\n" +
+        "Alamat: " + alamat + "\n" +
+        "No HP: " + hp + "\n" +
+        "Alasan: " + alasan;
+
+    var url = "https://wa.me/625126781399?text=" + encodeURIComponent(pesan);
+    window.open(url, "_blank");
+}
+
+const kuotaTotal = 500;
+
+/* ==== INIT STORAGE ==== */
+if(!localStorage.getItem("sisaKuota")){
+    localStorage.setItem("sisaKuota", 320);
+}
+if(!localStorage.getItem("penerimaList")){
+    localStorage.setItem("penerimaList", JSON.stringify([]));
+}
+
+let sisaKuota = parseInt(localStorage.getItem("sisaKuota"));
+let penerimaData = JSON.parse(localStorage.getItem("penerimaList"));
+
+/* ==== DATA PENERIMA REALISTIS ==== */
+const dummy = [
+ {nama:"Farah Nadia", kota:"Ipoh"},
+ {nama:"Aisyah Rahman", kota:"Shah Alam"},
+ {nama:"Nur Izzati", kota:"Kuala Lumpur"},
+ {nama:"Siti Aisyah", kota:"Johor Bahru"},
+ {nama:"Muhammad Danish", kota:"Penang"},
+ {nama:"Aina Sofea", kota:"Melaka"},
+ {nama:"Ahmad Fauzi", kota:"Bandung"},
+ {nama:"Rizky Pratama", kota:"Surabaya"},
+ {nama:"Dewi Lestari", kota:"Yogyakarta"},
+ {nama:"Siti Aminah", kota:"Bekasi"},
+ {nama:"Andi Saputra", kota:"Makassar"},
+ {nama:"Rahmat Hidayat", kota:"Medan"},
+ {nama:"Nurul Huda", kota:"Aceh"},
+ {nama:"Fajar Nugroho", kota:"Semarang"},
+ {nama:"Putri Ayuningtyas", kota:"Solo"},
+ {nama:"Budi Santoso", kota:"Malang"},
+ {nama:"Hendra Wijaya", kota:"Batam"},
+ {nama:"Rina Marlina", kota:"Cirebon"},
+ {nama:"Yusuf Kurniawan", kota:"Tangerang"},
+ {nama:"Intan Permata", kota:"Depok"},
+ {nama:"Agus Salim", kota:"Palembang"},
+ {nama:"Fitriani", kota:"Pekanbaru"},
+ {nama:"Syarif Hidayat", kota:"Pontianak"},
+ {nama:"Nur Afifah", kota:"Banjarmasin"},
+ {nama:"Ilham Ramadhan", kota:"Samarinda"},
+ {nama:"Rafi Prakoso", kota:"Balikpapan"},
+ {nama:"Dian Puspitasari", kota:"Bogor"},
+ {nama:"Maya Sari", kota:"Tasikmalaya"},
+ {nama:"Aldo Firmansyah", kota:"Cimahi"},
+ {nama:"Lina Hartati", kota:"Purwakarta"},
+ {nama:"Yuni Kartika", kota:"Garut"},
+ {nama:"Arif Setiawan", kota:"Kediri"},
+ {nama:"Nanda Saputra", kota:"Jambi"},
+ {nama:"Sri Wahyuni", kota:"Madiun"},
+ {nama:"Bagus Pratama", kota:"Sidoarjo"},
+ {nama:"Wulan Anggraini", kota:"Lamongan"},
+ {nama:"Rizal Maulana", kota:"Subang"},
+ {nama:"Novianti", kota:"Karawang"},
+ {nama:"Samsul Bahri", kota:"Pamekasan"},
+ {nama:"Zulkifli", kota:"Parepare"},
+ {nama:"Yuliana", kota:"Kupang"},
+ {nama:"Rendi Kurnia", kota:"Banyuwangi"},
+ {nama:"Siti Khadijah", kota:"Serang"},
+ {nama:"Robby Firmansyah", kota:"Cilegon"},
+ {nama:"Naufal Hakim", kota:"Purwokerto"},
+ {nama:"Cahya Putri", kota:"Salatiga"}
+];
+
+/* ==== RENDER ==== */
+function render(){
+    document.getElementById("sisaKuota").innerText = sisaKuota;
+    document.getElementById("progressKuota").style.width =
+        (sisaKuota / kuotaTotal * 100) + "%";
+
+    const list = document.getElementById("penerimaList");
+    list.innerHTML = "";
+
+    penerimaData.slice(0,6).forEach(p => {
+        const div = document.createElement("div");
+        div.className = "penerima-item";
+        div.innerHTML = `
+            <div class="penerima-left">
+                <img src="https://i.pravatar.cc/100?u=${p.nama}">
+                <div>
+                    <strong>${p.nama}</strong><br>
+                    <small class="text-light">${p.kota}</small>
+                </div>
+            </div>
+            <span class="status-diterima">DITERIMA</span>
+        `;
+        list.appendChild(div);
+    });
+}
+
+/* ==== TAMBAH DATA ==== */
+function tambahPenerima(){
+    if(sisaKuota <= 0) return;
+
+    const data = dummy[Math.floor(Math.random()*dummy.length)];
+    penerimaData.unshift(data);
+    sisaKuota--;
+
+    localStorage.setItem("sisaKuota", sisaKuota);
+    localStorage.setItem("penerimaList", JSON.stringify(penerimaData));
+
+    render();
+}
+
+/* ==== START ==== */
+render();
+setInterval(tambahPenerima, 3500);
+</script>
+</body>  
+  </html>
